@@ -1,1 +1,40 @@
-/* You can add global styles to this file, and also import other style files */
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background: linear-gradient(-45deg, #c21818, #fc5546, #2e2e2e, #444444);
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@keyframes gradientBG {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Glow effect for board */
+.board {
+    box-shadow: 0 0 20px rgba(255, 77, 77, 0.7),
+        0 0 40px rgba(255, 77, 77, 0.5),
+        0 0 60px rgba(255, 0, 0, 0.3);
+    transition: box-shadow 0.3s ease;
+}
+
+.board:hover {
+    box-shadow: 0 0 25px rgba(255, 77, 77, 0.9),
+        0 0 50px rgba(255, 77, 77, 0.7),
+        0 0 70px rgba(255, 0, 0, 0.5);
+}

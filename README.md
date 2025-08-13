@@ -1,59 +1,90 @@
-# Checkers
+# 🎮 Angular Checkers Game
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.15.
+A classic **Checkers** game implemented in **Angular 19** using a **service-driven architecture** for clean, maintainable logic separation.  
+The game includes **piece movement**, **capture mechanics**, **king promotion**, **turn switching**, and a **reset option** — all inside a **responsive board UI** with a smooth gradient background.
 
-## Development server
+---
 
-To start a local development server, run:
+## 🌐 Live Demo
+
+👉 [Click here to try the app](https://ahmad-889.github.io/checkers/)
+
+---
+
+## 🎯 What I Built
+
+This project is designed with **standalone components** and a **centralized game service** to handle all gameplay logic.  
+Here’s the breakdown:
+
+* ✅ `CheckersComponent`: Renders the game board, pieces, and handles click interactions  
+* ✅ `GameService`: Manages the board state, move validation, capturing, turn switching, and win detection  
+* ✅ Fully responsive layout that scales to fit any screen without scrolling  
+* ✅ Animated gradient background for a visually appealing experience
+
+---
+
+## 💡 Key Features
+
+* 🏁 **8×8 checkers board** with alternating light/dark cells  
+* 🎯 **Turn-based play** — Red always starts first  
+* ⚔ **Piece capturing** with jump moves  
+* 👑 **King promotion** when a piece reaches the opposite end  
+* 🔄 **Reset button** to restart the game instantly  
+* 📱 Fully responsive — no need to scroll, fits entirely on screen  
+* 🌈 **Animated gradient background** for an attractive design
+
+---
+
+## 🧱 Technologies Used
+
+* Angular 19 (Standalone Components)
+* TypeScript
+* SCSS (Responsive design + animated background)
+* Service-based state management
+
+---
+
+## 📸 Screenshot
+
+![Checkers Game](public/Screenshot.png)
+
+---
+
+## 📁 Project Structure
+
+
+```
+src/
+└── app/
+├── components/
+│ └── checkers/
+│ ├── checkers.component.ts # Board rendering & user interaction
+│ ├── checkers.component.html # Game board layout
+│ └── checkers.component.scss # Styling & responsive adjustments
+├── services/
+│ └── game.service.ts # Game logic: moves, captures, kinging, turn handling
+└── app.component.ts # Root component
+```
+
+## 🚀 Running the Project
+
+Install Angular CLI if you haven't:
 
 ```bash
+npm install -g @angular/cli
+```
+
+Install dependencies and serve:
+
+```bash
+npm install
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Visit `http://localhost:4200` to see the custom directives in action.
 
-## Code scaffolding
+---
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## 🔗 Author
+Made with ❤️ by
+Muhammad Ahmad
